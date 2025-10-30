@@ -1,7 +1,7 @@
 """
 Service pour rechercher des actualités via Mediastack API.
 """
-from __future__ import annotations
+
 import httpx
 from app.config.settings import get_settings
 from app.models.schemas import NewsArticle
